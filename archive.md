@@ -4,10 +4,13 @@ title: Archive
 permalink: /archive/
 ---
 
-This list of blog posts used to be on the main page. I've started writing on [newsletter.param.codes](https://newsletter.param.codes)
-so I repurposed the main page to be an introduction. This is the archive of those old blog posts.
+For new writing, start with [the log](https://log.param.codes/).
 
-There is also [the diary page](/diary) for old longer, more personal updates.
+- [Notes](https://notes.param.codes/): Technical notes and things I've been learning.
+- [Newsletter back issues](https://newsletter.param.codes/archive): Longer writing on Substack.
+- [Diary](/diary): Older personal updates.
+
+## Older blog posts
 
 <section class="post-list">
   <div class="container">
